@@ -145,7 +145,7 @@ figcaption{font-size:12px;color:var(--ink3);margin-top:7px;text-align:center}
 
 <header class="top">
 <div class="top-row">
-  <div class="brand">秀丽线虫 · 污染物暴露与衰老 测项手册<small>通用方法库 &nbsp;·&nbsp; 18 个模块 · 131 个测项 &nbsp;·&nbsp; v2026-11-23</small></div>
+  <div class="brand">秀丽线虫 · 污染物暴露与衰老 测项手册<small>通用方法库 &nbsp;·&nbsp; 18 个模块 · 133 个测项 &nbsp;·&nbsp; v2026-12-03（已纠错补全）</small></div>
   <input id="q" type="search" placeholder="搜索测项、仪器、试剂…（如 DTNB、Seahorse、氧磷型）">
   <div class="chips">
     <span class="lbl">优先级</span>
@@ -301,7 +301,7 @@ figcaption{font-size:12px;color:var(--ink3);margin-top:7px;text-align:center}
 <div class="b"><div class="h">仪器设备</div><ul><li>−80 °C 冰箱、液氮罐（长期保存）</li><li><b>标准卡纸冻存盒</b>（容器是关键，见下表）、解剖镜</li></ul></div>
 <div class="b"><div class="h">药剂与试剂</div><ul>
 <li>M9 缓冲液</li>
-<li><b>冻存液：</b>S-basal + 15% 甘油 或 10% DMSO（配成 2× 与虫液等体积混合 → 终浓度 5% DMSO / 7.5% 甘油）</li>
+<li><b>冻存液：</b>S-basal + 30% 甘油（WormBook 常规 2× 配法，等体积混合 → 终浓度 15% 甘油）或 10% DMSO（2× 等体积混合 → 终浓度 5% DMSO；注：部分文献亦用 5% 终浓度甘油，见下表）</li>
 <li>S-basal（NaCl 5.85 g/L、K₂HPO₄/KH₂PO₄ 缓冲 pH 6、胆固醇 5 mg/L）</li></ul></div>
 <div class="crit"><span class="hd">关键参数：照抄，不要自行调整</span>
 <table style="margin-top:6px"><thead><tr><th>因素</th><th>推荐</th><th>存活率</th></tr></thead><tbody>
@@ -389,6 +389,28 @@ figcaption{font-size:12px;color:var(--ink3);margin-top:7px;text-align:center}
 <div class="warn"><span class="hd">[冻结] 不能用 FUdR</span>要留世代，所以只能靠<b>每日转板</b>分离亲子代。这是人力上的硬成本，没有替代方案。代价是 bagging 率会显著高于用 FUdR 的文献常态（见 B2）。<br><b>优势：</b>线虫世代约 3 天，做到 F2/F3 的边际成本很低——这正是从鱼换到线虫的理由，不要浪费这个优势。</div>
 <p class="pair"><b>配对要求：</b><b>A5 冻存祖先</b>（跨代比较的基准）、<b>B7 子代寿命</b>、<b>P 模块</b>（各世代同批取样）、<b>R4 二次挑战</b>。</p>
 </article>
+
+<article class="item" id="A8" data-pri="3" data-cost="zero">
+<div class="ih"><span class="id">A8</span><h3>通用洗虫前段 SOP（生化 / 组学 / 化学分析共用）</h3><div class="tags"><span class="t pri">★★★</span><span class="t cost">公共前置</span></div></div>
+<p class="lead">全站所有一次性队列（E/J/K/M/P/Q 模块）共用的洗虫与分装标准前段，核心目的是彻底去除 OP50 细菌污染与体表吸附药物，并按互斥前处理路线分装保存。</p>
+<div class="b"><div class="h">操作步骤</div><ol class="steps">
+<li><b>收集：</b>用预冷 M9 缓冲液轻柔冲下 9 cm 板上的同步化线虫至离心管（涉及疏水化合物内暴露定量时使用<b>玻璃离心管</b>）。</li>
+<li><b>洗涤去菌（3 遍）：</b>低速离心（1 000 g，1–2 min）或自然沉降 3–5 min，弃上清；加新鲜 M9 重悬，重复洗 3 遍直至上清完全清亮无菌浑浊。</li>
+<li><b>互斥路线分装（收样当天一次性分好）：</b>① <b>RNA / qPCR / small RNA</b>：吸干上清立即液氮速冻，转 −80 °C（速冻后不可再做 ChIP 交联）；② <b>内暴露浓度</b>：再洗净并记录湿重，玻璃管速冻；③ <b>AChE 酶活</b>：冰浴非变性匀浆缓冲液独立留样；④ <b>生化（TAG / ROS / ATP / 蛋白羰基化）</b>：速冻分装，与 BCA 蛋白定量共用匀浆。</li>
+</ol></div>
+</article>
+
+<article class="item" id="A9" data-pri="3" data-cost="zero">
+<div class="ih"><span class="id">A9</span><h3>通用活体成像流程与参数锁定（显微成像公共规则）</h3><div class="tags"><span class="t pri">★★★</span><span class="t cost">公共前置</span></div></div>
+<p class="lead">全站所有显微成像测项（C8/F1/I2/J4–6/K1/K8/L1–5/M1–2）共用的制片、防伪影与曝光锁定规则。</p>
+<div class="b"><div class="h">制片与拍摄要点</div><ol class="steps">
+<li><b>剔除垂死个体：</b>从成像队列挑虫后先在体视镜下剔除已死或濒死个体（尤其拍蓝通道自发荧光时，防死亡荧光爆发污染）。</li>
+<li><b>制片麻醉：</b>载玻片制 <b>2% 琼脂糖垫</b>，滴加 <b>1–10 mM 左旋咪唑（M9 配）</b>，挑入线虫后盖盖玻片（尽量不用叠氮化钠，避免呼吸链抑制与代谢干扰）。</li>
+<li><b>参数一次锁定 [冻结]：</b>同一批次所有组必须完全固定激发/发射滤片、物镜（含 NA）、相机、曝光时间、增益（Gain）、Binning、ROI 勾画规则与分析软件版本，严禁开启“自动曝光”；保存 16-bit 原始图像。</li>
+<li><b>定量与归一化：</b>ImageJ 测虫体 Mean 减去邻近无虫区域背景 Mean 得校正平均强度，再除以当天对照组均值报相对值，同时永久保留原始灰度值。</li>
+</ol></div>
+</article>
+
 <section class="mod-head" id="mod-B"><span class="k">模块 B</span><h2>寿命与健康寿命</h2></section>
 <div class="mod-note" data-keep="1"><b>寿命是终点锚：所有标志物最终都要回答"能不能预测这个"。</b><br>
 <b>队列铁律：不从纵向队列抽虫做有创测量。</b>抽走的虫不是随机死亡，会让生存曲线偏倚，同时减少样本量。需要有创数据就从成像或处死队列取。唯一例外是纵向个体的<b>终末有创测量</b>（死亡当天或濒死时），且老年色素不适用于此（见 K1）。</div>
@@ -676,7 +698,7 @@ figcaption{font-size:12px;color:var(--ink3);margin-top:7px;text-align:center}
 <div class="b"><div class="h">品系 / 染色二选一</div><ul>
 <li><b>活体：</b><code>myo-3p::GFP</code> 类品系（可与 J4 线粒体同片，见下）</li>
 <li><b>固定染色：</b>4% PFA 固定 + Triton X-100 通透 + <b>荧光标记鬼笔环肽（phalloidin）</b></li></ul></div>
-<div class="b"><div class="h">仪器</div><p>荧光显微镜（<b>肌肉需 63× 以上</b>）、制冷相机、ImageJ。麻醉用左旋咪唑 + 2% 琼糖垫。</p></div>
+<div class="b"><div class="h">仪器</div><p>荧光显微镜（<b>肌肉需 63× 以上</b>）、制冷相机、ImageJ。麻醉用左旋咪唑 + 2% 琼脂糖垫。</p></div>
 <div class="b"><div class="h">操作步骤</div><ol class="steps">
 <li>从成像队列取虫，预筛剔除垂死个体</li>
 <li>活体品系：按通用成像流程制样；或按常规 PFA 固定 + 通透 + 染色流程</li>
@@ -842,7 +864,7 @@ figcaption{font-size:12px;color:var(--ink3);margin-top:7px;text-align:center}
 <div class="b"><div class="h">读数与单位</div><span class="read">咽部异常率（%）；末球面积或长度（µm）</span></div>
 <div class="b"><div class="h">仪器与药剂</div><ul>
 <li>复式显微镜（DIC 或相差，40× 以上）或荧光显微镜 + <code>myo-2p::GFP</code> 品系</li>
-<li>左旋咪唑（麻醉）、2% 琼糖垫、M9</li></ul></div>
+<li>左旋咪唑（麻醉）、2% 琼脂糖垫、M9</li></ul></div>
 <div class="b"><div class="h">操作步骤</div><ol class="steps">
 <li>从成像队列取虫，制样同通用成像流程</li>
 <li>拍摄咽部全长，判定：末球肿胀/萎缩、咽管变形、组织空泡化</li>
@@ -969,7 +991,7 @@ figcaption{font-size:12px;color:var(--ink3);margin-top:7px;text-align:center}
 <p style="font-family:var(--mono);font-size:12.5px;background:var(--bg);border:1px solid var(--rule);padding:10px 12px;border-radius:5px;line-height:1.9">
 抑制率 (%) = (1 − ΔA_treated / ΔA_control) × 100<br>
 比活力 = (ΔA/min × V_total) / (ε × l × V_sample × [protein])<br>
-　　ε(TNB, 412 nm) = 13 600 M⁻¹cm⁻¹；l = 光程（96 孔板按液量换算或用已知标准校准）</p></div>
+　　ε(TNB, 412 nm) = 13 600 M⁻¹cm⁻¹（现代文献在 pH 8.0 / 25 °C 下亦常用修订值 14 150 M⁻¹cm⁻¹，实验内固定其一即可）；l = 光程（96 孔板按液量换算或用已知标准校准）</p></div>
 
 <div class="b"><div class="h">样品处理与保存</div>
 <table><thead><tr><th>环节</th><th>条件</th><th>为什么</th></tr></thead><tbody>
@@ -1181,7 +1203,7 @@ figcaption{font-size:12px;color:var(--ink3);margin-top:7px;text-align:center}
 <tr><td><b>左旋咪唑（levamisole）</b></td><td><span class="t" style="margin-right:4px">[待定]</span>需预实验定，使野生型在约 30–60 min 内半数瘫痪</td><td>浓度太高则所有组都秒瘫，看不出差异；太低则无信号。<b>这是本项唯一需要预实验的参数</b></td></tr>
 <tr><td>M9 缓冲液</td><td>—</td><td>液相法的介质</td></tr>
 </tbody></table>
-<div class="note"><span class="hd">注意同一试剂的两个用途</span>左旋咪唑在模块 B 成像里是<b>麻醉剂</b>（1–10 mM）。这里是<b>受体激动剂探针</b>，浓度与判读完全不同，记录表里要分开列，不要混用同一瓶稀释液的标签。</div></div>
+<div class="note"><span class="hd">注意同一试剂的两个用途</span>左旋咪唑在各显微成像测项（如 C8、F1、J4、K1、M1 等）里是<b>麻醉剂</b>（1–10 mM）。这里是<b>受体激动剂探针</b>，浓度与判读完全不同，记录表里要分开列，不要混用同一瓶稀释液的标签。</div></div>
 
 <div class="b"><div class="h">操作步骤（液相法）</div><ol class="steps">
 <li>各组取同龄成虫，24 孔板每孔投入固定条数（如 10–20 条），<b>每孔虫数记录实际值</b></li>
@@ -1279,18 +1301,18 @@ figcaption{font-size:12px;color:var(--ink3);margin-top:7px;text-align:center}
 <li>制冷相机、ImageJ/Fiji</li>
 <li>载玻片、盖玻片</li></ul></div>
 
-<div class="b"><div class="h">药剂与试剂</div><p><b>左旋咪唑</b>（麻醉，1–10 mM）、<b>2% 琼糖</b>（琼糖垫）、M9。<span style="color:var(--crit)">不用叠氮化钠</span>——有毒性且影响代谢读数。</p></div>
+<div class="b"><div class="h">药剂与试剂</div><p><b>左旋咪唑</b>（麻醉，1–10 mM）、<b>2% 琼糖</b>（琼脂糖垫）、M9。<span style="color:var(--crit)">不用叠氮化钠</span>——有毒性且影响代谢读数。</p></div>
 
 <div class="b"><div class="h">操作步骤</div><ol class="steps">
 <li>从成像队列取虫（<b>不从纵向队列取</b>），解剖镜下预筛，剔除垂死个体</li>
-<li>琼糖垫上滴含左旋咪唑的 M9，挑虫入液滴，头尾朝向排列一致</li>
+<li>琼脂糖垫上滴含左旋咪唑的 M9，挑虫入液滴，头尾朝向排列一致</li>
 <li>盖盖玻片，按锁定的成像参数拍摄</li>
 <li>逐虫检查胞体与轴突，判定退行标志：<b>胞体缺失、胞体肿胀、轴突断裂、珠状膨大（blebbing）</b></li>
 <li>记录每虫的退行神经元数；每组 ≥30 条</li>
 <li><b>每次成像带当天的同批对照</b>；拍完即弃，不回原板</li>
 </ol></div>
 
-<div class="warn"><span class="hd">[冻结] 成像参数必须一次锁定并全部记录</span>激发/发射波长或滤片组、物镜型号与倍率（含 NA）、相机型号、曝光时间（ms）、增益/激光功率、binning、麻醉剂与浓度、琼糖垫浓度、<b>ROI 定义规则</b>、背景扣除方式、分析软件与版本。<br>文献中这组参数的缺失率约七成（14 篇中 0 篇齐全）——<b>这是我们成本几乎为零就能做得更规范的地方</b>。ROI 规则的具体性要达到这种程度："取前后段体壁肌并排除阴门中段"。</div>
+<div class="warn"><span class="hd">[冻结] 成像参数必须一次锁定并全部记录</span>激发/发射波长或滤片组、物镜型号与倍率（含 NA）、相机型号、曝光时间（ms）、增益/激光功率、binning、麻醉剂与浓度、琼脂糖垫浓度、<b>ROI 定义规则</b>、背景扣除方式、分析软件与版本。<br>文献中这组参数的缺失率约七成（14 篇中 0 篇齐全）——<b>这是我们成本几乎为零就能做得更规范的地方</b>。ROI 规则的具体性要达到这种程度："取前后段体壁肌并排除阴门中段"。</div>
 
 <div class="b"><div class="h">样品处理与保存</div><p>活体成像，无匀浆。<b>原始图像必须从第一天起全部保存</b>（不只保存分析结果），按日期_批次_测项的文件名归档，将来换系统可回溯分析。</p></div>
 
@@ -1312,12 +1334,12 @@ figcaption{font-size:12px;color:var(--ink3);margin-top:7px;text-align:center}
 <li>左旋咪唑（麻醉）、2% 琼糖、M9、载玻片盖玻片</li></ul></div>
 <div class="b"><div class="h">操作步骤</div><ol class="steps">
 <li>从成像队列取虫（<b>不从纵向队列取</b>），解剖镜下预筛剔除垂死个体</li>
-<li>琼糖垫 + 含左旋咪唑的 M9，挑虫入液滴，头尾朝向一致</li>
+<li>琼脂糖垫 + 含左旋咪唑的 M9，挑虫入液滴，头尾朝向一致</li>
 <li>逐虫检查 <b>CEP 与 ADE</b> 神经元的胞体与树突</li>
 <li>判定退行标志：<b>胞体缺失、胞体肿胀、树突断裂、树突出现珠状膨大（blebbing）</b></li>
 <li>记录每虫的退行神经元数；每组 <b>≥30 条</b></li>
 <li>每次成像带当天同批对照；拍完即弃，不回原板</li></ol></div>
-<div class="warn"><span class="hd">[冻结] 成像参数一次锁定</span>激发/发射波长或滤片组、物镜（含 NA）、相机、曝光时间、增益、binning、麻醉剂与浓度、琼糖垫浓度、<b>ROI 与退行判定规则</b>、分析软件与版本。<br>文献中这组参数缺失率约七成——成本几乎为零就能做得更规范。</div>
+<div class="warn"><span class="hd">[冻结] 成像参数一次锁定</span>激发/发射波长或滤片组、物镜（含 NA）、相机、曝光时间、增益、binning、麻醉剂与浓度、琼脂糖垫浓度、<b>ROI 与退行判定规则</b>、分析软件与版本。<br>文献中这组参数缺失率约七成——成本几乎为零就能做得更规范。</div>
 <p class="pair"><b>配对要求：</b><b>F2 / F3 行为（功能对照）</b>、<b>E8 胆碱能形态（同日同批，这是"可逆 vs 不可逆"对照的关键）</b>、<b>R4 二次挑战</b>、<b>F4 DA 浓度</b>。</p>
 </article>
 
@@ -1732,7 +1754,7 @@ figcaption{font-size:12px;color:var(--ink3);margin-top:7px;text-align:center}
 <li>记录卵壳形态异常（变形、破损、过薄）</li>
 <li><b>或</b>：取已产出的未孵化卵，在玻片上定时观察，判断停滞在哪一期</li>
 <li>每组 ≥20 条虫 / ≥100 枚卵</li></ol></div>
-<div class="warn"><span class="hd">坑</span>① 胚胎分期需要训练，建议先用正常虫建立自己的图谱；② 麻醉与压片会压坏胚胎 → 盖玻片下垫琼糖垫，<b>不要加压</b>；③ 本项是快照，不能推断动力学——要知道"停滞多久"需做定时观察。</div>
+<div class="warn"><span class="hd">坑</span>① 胚胎分期需要训练，建议先用正常虫建立自己的图谱；② 麻醉与压片会压坏胚胎 → 盖玻片下垫琼脂糖垫，<b>不要加压</b>；③ 本项是快照，不能推断动力学——要知道"停滞多久"需做定时观察。</div>
 <p class="pair"><b>配对要求：</b><b>H4 孵化率（强制配对解释）+ H3 滞留卵</b>。</p>
 </article>
 
@@ -2051,14 +2073,14 @@ figcaption{font-size:12px;color:var(--ink3);margin-top:7px;text-align:center}
 <div class="b"><div class="h">仪器与药剂</div><ul>
 <li>荧光显微镜（<b>共聚焦更好</b>，体壁肌建议 63×）、制冷相机</li>
 <li>ImageJ/Fiji（可用 Mitochondria Analyzer / MiNA 一类插件做形态参数）</li>
-<li>左旋咪唑（麻醉）、2% 琼糖垫、M9</li></ul></div>
+<li>左旋咪唑（麻醉）、2% 琼脂糖垫、M9</li></ul></div>
 
 <div class="crit"><span class="hd">制样时间就是一个实验变量</span>线虫在 <b>M9 缓冲液中放置约 30 min 后线粒体即开始出现碎片化</b>。这意味着："挑虫 → 上片 → 拍照"的总时长如果不固定，先拍的和后拍的就不是同一个生物学状态。<br>
 <b>对策：</b>① 把"从入液滴到按下快门"的时限写死（例如 ≤10 min），超时的片子弃掉重做；② 每片虫数不要太多；③ 对照组与暴露组<b>交替制片</b>，不要先把对照组全拍完。</div>
 
 <div class="b"><div class="h">操作步骤</div><ol class="steps">
 <li>从成像队列取虫，解剖镜下预筛，剔除垂死个体</li>
-<li>琼糖垫 + 含左旋咪唑的 M9，挑虫入液滴，<b>计时开始</b></li>
+<li>琼脂糖垫 + 含左旋咪唑的 M9，挑虫入液滴，<b>计时开始</b></li>
 <li>盖盖玻片，在限定时限内完成成像；目标组织固定（如体壁肌前后段，排除阴门中段）</li>
 <li>每虫拍固定数量视野/Z 栈；每组 ≥20–30 条</li>
 <li>ImageJ 做分级或形态参数提取；<b>分级需盲法 + 评分者一致性（κ ≥ 0.7）</b></li>
@@ -2344,7 +2366,7 @@ figcaption{font-size:12px;color:var(--ink3);margin-top:7px;text-align:center}
 <li>品系：<b>TJ375</b> 或 <b>CL2070</b>（hsp-16.2p::GFP）。订购前到 CGC 核对</li>
 <li>荧光显微镜 + GFP 滤片、制冷相机、ImageJ</li>
 <li>左旋咪唑、2% 琼糖、M9</li></ul></div>
-<div class="b"><div class="h">操作步骤</div><p>同通用成像流程（成像队列取虫 → 预筛剔除垂死 → 琼糖垫制样 → 按锁定参数成像 → 带当天对照 → 拍完即弃）。定量用 K1 的 ImageJ 流程（16-bit、虫体 ROI、等面积背景 ROI、对当天对照归一）。</p></div>
+<div class="b"><div class="h">操作步骤</div><p>同通用成像流程（成像队列取虫 → 预筛剔除垂死 → 琼脂糖垫制样 → 按锁定参数成像 → 带当天对照 → 拍完即弃）。定量用 K1 的 ImageJ 流程（16-bit、虫体 ROI、等面积背景 ROI、对当天对照归一）。</p></div>
 <div class="warn"><span class="hd">坑</span>① hsp-16.2 的表达<b>个体间变异极大</b>（这本身被当作"个体对应激的异质性"来研究）→ 必须大样本（≥30 条）并报分布而非只报均值；② 它对温度极度敏感——<b>取板到成像期间的任何温度波动都会诱导表达</b>，必须控制操作室温并固定流程时长；③ 不要跨批次合并原始强度。</div>
 <p class="pair"><b>配对要求：</b><b>L2 内质网 UPR + J6 线粒体 UPR（同日，区分应激发生在哪个器室）</b>；与 <b>N1 热耐受</b>（转录响应 ↔ 实际抗性）、<b>P3 qPCR</b>（荧光 ↔ mRNA）。</p>
 </article>
@@ -3321,7 +3343,7 @@ figcaption{font-size:12px;color:var(--ink3);margin-top:7px;text-align:center}
 <li>以<b>最敏感终点的 EC10 及以下</b>作为慢性暴露浓度的上界</li></ol></div>
 <div class="cmp"><span class="hd">化合物特异 · 当前阶段（毒死蜱）</span>
 <b>最敏感终点排序</b>（同体系：L1 起 48 h，K-medium）：生殖 EC50（16–34 ng/L）&lt; 摄食 EC50（0.17–4.4 µM）&lt; 发育 EC50（1–4 µM）≈ 24 h 致死 LC50（2.755 µM）&lt; 4 h 运动 EC50（4–5 µM）。<b>生殖比致死低 80–170 倍。</b><br>
-<b>慢性浓度建议：</b>"亚致死但可测" <b>0.05–0.5 µM（17–175 ng/L）</b>；"明确损伤但避免死亡" <b>1–3 µM（0.35–1.05 mg/L）</b>，且不超过水溶解度。<br>
+<b>慢性浓度建议：</b>"亚致死但可测" <b>0.05–0.5 µM（17.5–175 µg/L）</b>；"明确损伤但避免死亡" <b>1–3 µM（0.35–1.05 mg/L）</b>，且不超过水溶解度。<br>
 <b>重要校正：</b>生殖 EC50 在不同体系差两个数量级（液体 K-medium 16–34 ng/L vs 琼脂 2.6–10 µM），原因是介质吸附、暴露起点、终点定义都不同。<b>主实验用琼脂，所以应参照琼脂体系那一档。</b><br>
 <b>环境相关性锚点 [建议]：</b>地表水中毒死蜱实测 0.30–190 ng/L。最低浓度组可取一个环境相关浓度（例如 1–10 µg/L），即使预期无效应，在论文里作为环境相关性的锚点。</div>
 <p class="pair"><b>配对要求：</b><b>H6 + H1（终点流程）</b>；结果决定主实验的 C1–C5，因此<b>必须在主实验开工前完成</b>。</p>
@@ -3409,7 +3431,7 @@ figcaption{font-size:12px;color:var(--ink3);margin-top:7px;text-align:center}
 <section class="mod-head" style="border-bottom-color:var(--rule2)"><span class="k">说明</span><h2>本手册的范围与局限</h2></section>
 <article class="item" data-keep="1" data-pri="0" data-cost="">
 <div class="b"><div class="h">覆盖范围</div>
-<p><b>18 个模块、131 个测项，全部已写满。</b>每项含：定位、读数与单位、仪器设备、药剂与配方、编号操作步骤、样品处理与保存（速冻 / 分装 / 温度 / 避光 / 时限 / 容器材质）、坑与常见错误、配对要求。</p>
+<p><b>18 个模块、133 个测项，全部已写满。</b>每项含：定位、读数与单位、仪器设备、药剂与配方、编号操作步骤、样品处理与保存（速冻 / 分装 / 温度 / 避光 / 时限 / 容器材质）、坑与常见错误、配对要求。</p>
 <table><thead><tr><th>模块</th><th>内容</th><th>项数</th></tr></thead><tbody>
 <tr><td>A</td><td>前置体系：培养、同步化、暴露、冻存、世代分支</td><td>7</td></tr>
 <tr><td>B</td><td>寿命与健康寿命</td><td>7</td></tr>
